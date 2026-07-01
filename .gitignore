@@ -1,0 +1,29 @@
+.lab-agent/
+
+# Local harvest outputs and generated data
+test_runs/
+harvests/
+outputs/
+output/
+runs/
+pdfs/
+*.pdf
+*.part
+records.csv
+doi_list.txt
+download_manifest.csv
+summary.json
+
+# Local environment and editor state
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
