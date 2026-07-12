@@ -37,7 +37,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 
-USER_AGENT = "oa-pdf-harvester/0.1 (mailto:please-set-email@example.com)"
+USER_AGENT = "taxonomy-paper-finder/1.0 (mailto:please-set-email@example.com)"
 OPENALEX_ENDPOINT = "https://api.openalex.org/works"
 CROSSREF_ENDPOINT = "https://api.crossref.org/works"
 EUROPEPMC_ENDPOINT = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
@@ -146,7 +146,7 @@ def request_json(
 
 def build_user_agent(email: str = "") -> str:
     if email:
-        return f"oa-pdf-harvester/0.1 (mailto:{email})"
+        return f"taxonomy-paper-finder/1.0 (mailto:{email})"
     return USER_AGENT
 
 

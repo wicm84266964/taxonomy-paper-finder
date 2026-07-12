@@ -1,0 +1,89 @@
+{
+  "session": {
+    "session_id": "review-20260712-a",
+    "generated_at": "2026-07-12T12:00:00Z",
+    "review_mode": "interactive-review",
+    "user_goal": "Find taxonomy papers worth reading and retrieve open PDFs",
+    "sources": ["biorxiv"],
+    "candidate_file": "runtime/candidates/example.paper-records.json"
+  },
+  "inspected_candidates": [
+    {
+      "candidate_id": "biorxiv:10.1101/2026.07.12.123456",
+      "paper": {
+        "source": "biorxiv",
+        "source_id": "10.1101/2026.07.12.123456",
+        "doi": "10.1101/2026.07.12.123456",
+        "title": "A biodiversity benchmark for specimen-aware retrieval",
+        "authors": ["A. Researcher", "B. Taxonomist"],
+        "published_at": "2026-07-12",
+        "year": "2026",
+        "journal": "bioRxiv",
+        "url": "https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1",
+        "landing_url": "https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1",
+        "pdf_urls": ["https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1.full.pdf"],
+        "source_links": {
+          "landing_page": "https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1",
+          "pdf_url": "https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1.full.pdf",
+          "doi_url": "https://doi.org/10.1101/2026.07.12.123456"
+        }
+      },
+      "inspection_level": "html",
+      "decision": {
+        "outcome": "shortlist",
+        "reasons": ["Direct specimen-level transfer value for taxonomy workflows."],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "kind": "html",
+          "url": "https://www.biorxiv.org/content/10.1101/2026.07.12.123456v1",
+          "note": "Methods and benchmark are directly relevant to specimen-aware retrieval."
+        }
+      ]
+    }
+  ],
+  "recommendations": {
+    "primary": ["biorxiv:10.1101/2026.07.12.123456"],
+    "shortlist_order": ["biorxiv:10.1101/2026.07.12.123456"],
+    "deep_reads": [
+      {
+        "candidate_id": "biorxiv:10.1101/2026.07.12.123456",
+        "why_read": "Best direct fit for specimen-aware taxonomy workflows.",
+        "focus_questions": ["Can the benchmark transfer to local specimen collections?"]
+      }
+    ]
+  },
+  "digest_ready": {
+    "digest_date": "2026-07-12",
+    "label": "Taxonomy Paper Finder daily review",
+    "overview": "One strong paper survived the daily review.",
+    "selection_rationale": "Direct taxonomy workflow value was prioritized.",
+    "shortlist_cards": [
+      {
+        "candidate_id": "biorxiv:10.1101/2026.07.12.123456",
+        "headline": "Specimen-aware biodiversity benchmark",
+        "why_it_matters": "The benchmark can inform retrieval and annotation workflows."
+      }
+    ],
+    "deep_read_briefs": [
+      {
+        "candidate_id": "biorxiv:10.1101/2026.07.12.123456",
+        "narrative": "Read the methods and dataset design before adapting it."
+      }
+    ],
+    "detailed_analysis": [
+      {
+        "candidate_id": "biorxiv:10.1101/2026.07.12.123456",
+        "analysis": "The work connects specimen metadata and retrieval evaluation."
+      }
+    ],
+    "next_dialogue_prompts": ["Ask whether to download the open PDF."],
+    "counts": {
+      "inspected_total": 1,
+      "recommended_total": 1,
+      "selected_total": 1,
+      "deep_read_total": 1
+    }
+  }
+}

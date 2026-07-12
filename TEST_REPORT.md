@@ -1,4 +1,18 @@
-# Taxonomy PDF Harvest Test Report
+# Taxonomy Paper Finder Test Report
+
+## Unified workflow regression (2026-07-12)
+
+- 10 offline unit tests pass.
+- Coverage includes normalized daily candidates, report validation, digest export,
+  deep-read and primary selection, missing-candidate rejection, Harvest CSV
+  compatibility, DOI normalization and deduplication, and offline fallback.
+- Python compile checks pass for all scripts and tests.
+- JSON parsing passes for configuration, schemas, and the screening-report fixture.
+- A real CLI dry run converts one deep-read paper into `records.csv`, then the
+  harvester reads it and records a `dry_run` manifest row without downloading.
+- No PDF, database, model, runtime, or credential files are included in the repository.
+
+## Historical harvest validation
 
 Note: bulky `test_runs/` PDF outputs were removed after validation so this package stays portable. The counts below are retained as validation evidence.
 
