@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible Taxonomy Paper Finder problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use public or synthetic records. Remove API keys, subscription credentials, unpublished screening notes, private literature collections, downloaded copyrighted files, local paths, and personal information.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: "For example: v1.0.0 or abc1234"
+    validations:
+      required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Affected workflow
+      options:
+        - Daily recommendations
+        - Topic or historical search
+        - Candidate screening
+        - Digest export
+        - PDF harvest bridge
+        - PDF download or validation
+        - Agent skill
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Runtime environment
+      description: Include the operating system, Python version, and data source when relevant.
+      placeholder: "Windows 11, Python 3.12, OpenAlex"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable command sequence using public or synthetic records.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or record excerpt
+      description: Include only the minimum relevant output after removing private search and access details.
+      render: shell
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I used public or synthetic records and removed credentials, unpublished notes, private collections, downloaded files, and personal information.
+          required: true

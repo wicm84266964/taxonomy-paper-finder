@@ -1,0 +1,51 @@
+name: Feature request
+description: Propose a literature discovery workflow improvement
+title: "[Feature]: "
+body:
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Literature workflow
+      options:
+        - Daily recommendations
+        - Topic or historical search
+        - Candidate screening
+        - Digest export
+        - PDF harvest bridge
+        - PDF download or validation
+        - Agent skill
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research problem to solve
+      description: Describe the discovery, screening, or acquisition limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the expected result without including private literature materials.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Review and evidence needs
+      description: Explain how source links, screening decisions, or download legality should remain auditable.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues for a similar request.
+          required: true
+        - label: This request contains no credentials, unpublished notes, private collections, downloaded copyrighted files, or personal information.
+          required: true
